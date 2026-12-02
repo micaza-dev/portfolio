@@ -3,10 +3,7 @@ import type { Localized } from '../i18n/language'
 export const contact = {
     email: 'micaza.dev@gmail.com',
     phone: '+34 622 21 60 83',
-    location: {
-        en: 'Calle Mayor #19, Catadau, Valencia, Spain',
-        es: 'Calle Mayor #19, Catadau, Valencia, España',
-    } as Localized,
+    location: { en: 'Valencia, Spain', es: 'Valencia, España' } as Localized,
     // PDFs generados desde cv/ con `make` (fuente LaTeX por idioma).
     cvUrl: {
         en: `${import.meta.env.BASE_URL}cv/cv-en.pdf`,
