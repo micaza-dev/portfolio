@@ -13,6 +13,6 @@ export const contact = {
         { name: 'GitHub',    url: 'https://github.com/micaza-dev' },
         { name: 'LinkedIn',  url: 'https://www.linkedin.com/in/miguel-zamora-3005523aa/' },
         { name: 'Telegram',  url: 'https://t.me/andr_migue' },
-        { name: 'Discord',   url: 'https://discord.com/users/andr_migue' },
+        { name: 'Discord',   url: 'https://discord.com/users/micaza_dev' },
     ],
 }
