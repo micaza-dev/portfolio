@@ -152,7 +152,7 @@ export const projects: Project[] = [
             en: 'Python CLI tool that generates customized QR codes using qrcode and Pillow, embedding a centered logo via LANCZOS resampling and ERROR_CORRECT_H error correction to preserve scannability despite the image overlay.',
             es: 'Herramienta CLI en Python que genera códigos QR personalizados con qrcode y Pillow, incrustando un logo centrado mediante remuestreo LANCZOS y corrección de errores ERROR_CORRECT_H para mantener la legibilidad pese a la imagen superpuesta.',
         },
-        url: 'https://github.com/micaza-dev/QR-Generator',
+        url: 'https://github.com/micaza-dev/qrgen',
         language: 'Python',
         stars: 1,
         forks: 0,
