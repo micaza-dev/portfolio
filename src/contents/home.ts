@@ -34,7 +34,7 @@ export const home = {
         { en: 'Ownership', es: 'Responsabilidad' },
     ] as Localized[],
     // Nombres de `projects.ts` que se muestran en Home.
-    featuredProjects: ['Shelfie', 'BrushBot-3000','ToDo', 'Mistborn Maze'],
+    featuredProjects: ['Astarship', 'Shelfie', 'BrushBot-3000','ToDo', 'Mistborn Maze'],
     education: [
         {
             degree: { en: 'BSc in Computer Science', es: 'Licenciatura en Ciencia de la Computación' },
