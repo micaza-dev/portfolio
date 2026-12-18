@@ -23,11 +23,5 @@ dist-ssr
 *.sln
 *.sw?
 .claude
-# LaTeX (cv/)
-cv/*.aux
-cv/*.fdb_latexmk
-cv/*.fls
-cv/*.log
-cv/*.out
-cv/*.synctex.gz
-cv/*.pdf
+# CV sources (LaTeX), kept local only
+/cv/
