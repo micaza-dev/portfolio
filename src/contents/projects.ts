@@ -24,9 +24,9 @@ export const projects: Project[] = [
             en: 'Full-stack platform that automatically generates balanced tourist itineraries (activity-type proportions, category coverage and physical effort) with a four-role validation workflow: admin, guide, operations manager and tourist. Built by a team of 6 for Databases II and Software Engineering, where I was the top contributor (~360 of 860+ commits) across the whole stack: the backend scaffolding and core FastAPI + SQLAlchemy 2 + Alembic models over PostgreSQL, bcrypt/JWT authentication with ownership rules, the balanced itinerary generator, the ER model, and most of the React 19 + TypeScript frontend (component library, role-based pages, typed TanStack Query API layer and accessibility review), plus reports and CI.',
             es: 'Plataforma full-stack que genera automáticamente itinerarios turísticos equilibrados (proporción por tipo de actividad, cobertura de categorías y esfuerzo físico) con un flujo de validación de cuatro roles: administrador, guía, jefe de operaciones y turista. Hecha por un equipo de 6 para Bases de Datos II e Ingeniería de Software, donde fui el principal contribuidor (~360 de más de 860 commits) en todo el stack: la base del backend y los modelos principales con FastAPI + SQLAlchemy 2 + Alembic sobre PostgreSQL, la autenticación con bcrypt/JWT y reglas de propiedad, el generador de itinerarios equilibrados, el modelo entidad-relación y la mayor parte del frontend en React 19 + TypeScript (biblioteca de componentes, páginas por rol, capa de API tipada con TanStack Query y revisión de accesibilidad), además de reportes y CI.',
         },
-        url: 'https://github.com/micaza-dev/astarship',
+        url: 'https://github.com/alfonsotejeda/astarship',
         language: 'Python',
-        stars: 1,
+        stars: 5,
         forks: 0,
         tags: ['FastAPI', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'CI/CD'],
         imageFolder: 'Astarship'
