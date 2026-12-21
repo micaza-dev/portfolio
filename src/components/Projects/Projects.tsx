@@ -2,6 +2,7 @@ import './Projects.css'
 import Section from '../Section/Section'
 import ProjectFeature from '../ProjectFeature/ProjectFeature'
 import ProjectCard from '../ProjectCard/ProjectCard'
+import SearchTree from '../SearchTree/SearchTree'
 import { projects, type Project } from '../../contents/projects'
 import { featured } from '../../contents/featured'
 import { home } from '../../contents/home'
@@ -20,7 +21,12 @@ export default function Projects() {
         <Section id='proyectos' title={t.sections.projects} className='projects'>
             <div className='projects__featured'>
                 {featuredProjects.map(project => (
-                    <ProjectFeature key={project.name} project={project} details={featured[project.name]} />
+                    <ProjectFeature
+                        key={project.name}
+                        project={project}
+                        details={featured[project.name]}
+                        media={project.name === 'closed-world' ? <SearchTree /> : undefined}
+                    />
                 ))}
             </div>
 

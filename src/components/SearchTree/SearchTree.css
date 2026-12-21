@@ -1,0 +1,207 @@
+.search-tree {
+    display: grid;
+    gap: var(--space-3);
+    margin: 0;
+}
+
+.search-tree__panel {
+    display: grid;
+    gap: var(--space-8);
+    padding: var(--space-8);
+    background: var(--lamina);
+    border-radius: var(--radius-lg);
+}
+
+.search-tree__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+}
+
+.search-tree__level {
+    font-weight: var(--fw-semibold);
+}
+
+.search-tree__switch {
+    display: inline-flex;
+    border: 1px solid var(--trazo);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+}
+
+.search-tree__switch button {
+    padding: var(--space-2) var(--space-4);
+    background: transparent;
+    border: 0;
+    color: var(--grafito);
+    font: var(--fw-semibold) var(--fs-pequeño)/var(--lh-pequeño) var(--font-sans);
+    cursor: pointer;
+}
+
+.search-tree__switch button + button {
+    border-left: 1px solid var(--trazo);
+}
+
+.search-tree__switch button[aria-pressed='true'] {
+    background: var(--cobalto);
+    color: var(--sobre-cobalto);
+}
+
+.search-tree__switch button:focus-visible {
+    outline-offset: -3px;
+}
+
+.search-tree__body {
+    display: grid;
+    grid-template-columns: minmax(0, 23rem) minmax(0, 1fr);
+    gap: var(--space-12);
+    align-items: start;
+}
+
+.search-tree__program {
+    display: grid;
+    gap: var(--space-1);
+    list-style: none;
+    counter-reset: clause;
+    font-size: var(--fs-codigo);
+}
+
+.search-tree__program li {
+    counter-increment: clause;
+    display: grid;
+    grid-template-columns: 2em minmax(0, 1fr);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-sm);
+}
+
+.search-tree__program li::before {
+    content: counter(clause);
+    color: var(--grafito);
+    font-family: var(--font-mono);
+}
+
+.search-tree__program li.is-moved {
+    background: color-mix(in srgb, var(--cobalto) 14%, var(--lamina));
+}
+
+.search-tree__program code {
+    overflow-wrap: anywhere;
+}
+
+/* Árbol: cada hijo cuelga de una línea vertical, como un pasillo de la mazmorra. */
+.tree,
+.tree__children {
+    list-style: none;
+}
+
+.tree__children {
+    margin-left: 7px;
+    padding-left: var(--space-6);
+    border-left: 2px solid var(--trazo);
+}
+
+.tree__node {
+    position: relative;
+    padding-block: var(--space-1);
+}
+
+.tree__children > .tree__node::before {
+    content: '';
+    position: absolute;
+    left: calc(-1 * var(--space-6));
+    top: calc(var(--space-1) + 0.85em);
+    width: calc(var(--space-6) - 4px);
+    border-top: 2px solid var(--trazo);
+}
+
+.tree__row {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-1) var(--space-3);
+}
+
+.tree__mark {
+    flex: none;
+    width: 12px;
+    height: 12px;
+    align-self: center;
+    background: var(--tinta);
+}
+
+.tree__goal {
+    font-size: var(--fs-codigo);
+}
+
+.tree__note {
+    font-size: var(--fs-pequeño);
+    color: var(--grafito);
+}
+
+/* Estados: el bucle se apaga como una antorcha; lo no probado queda en hueco. */
+.tree__node--loop > .tree__row .tree__mark {
+    background: var(--grafito);
+}
+
+.tree__node--loop .tree__children .tree__node--loop > .tree__row {
+    opacity: 0.75;
+}
+
+.tree__node--fail > .tree__row .tree__mark {
+    background: transparent;
+    border: 2px solid var(--grafito);
+}
+
+.tree__node--fail > .tree__row .tree__goal {
+    color: var(--grafito);
+}
+
+.tree__node--untried > .tree__row .tree__mark {
+    background: transparent;
+    border: 2px dashed var(--grafito);
+}
+
+.tree__node--untried > .tree__row .tree__goal {
+    color: var(--grafito);
+}
+
+.tree__node--success > .tree__row .tree__mark {
+    background: var(--cobalto);
+}
+
+.tree__node--success > .tree__row .tree__goal,
+.tree__node--success > .tree__row .tree__note {
+    color: var(--cobalto);
+    font-weight: var(--fw-semibold);
+}
+
+.search-tree__caption {
+    max-width: var(--columna);
+    font-size: var(--fs-pequeño);
+    line-height: var(--lh-pequeño);
+    color: var(--grafito);
+}
+
+@media (max-width: 760px) {
+    .search-tree__panel {
+        padding: var(--space-4);
+        gap: var(--space-6);
+        border-radius: var(--radius-sm);
+    }
+
+    .search-tree__body {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-6);
+    }
+
+    .tree__children {
+        padding-left: var(--space-4);
+    }
+
+    .tree__children > .tree__node::before {
+        left: calc(-1 * var(--space-4));
+        width: calc(var(--space-4) - 4px);
+    }
+}
