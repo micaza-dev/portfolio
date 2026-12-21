@@ -4,7 +4,7 @@ import TopBar from '../components/TopBar/TopBar'
 import Hero from '../components/Hero/Hero'
 import About from '../components/About/About'
 import Projects from '../components/Projects/Projects'
-import TimeLine from '../components/Sections/TimeLine/TimeLine'
+import Timeline from '../components/Timeline/Timeline'
 import { contact } from '../contents/contact'
 import { useLanguage } from '../i18n/language'
 import { useHashOnLoad } from '../hooks/useHashOnLoad'
@@ -30,9 +30,7 @@ export default function DefaultPage({ theme, toggleTheme }: DefaultPageProps) {
 
                 <Projects />
 
-                <Section id='trayectoria' title={t.sections.timeline}>
-                    <TimeLine />
-                </Section>
+                <Timeline />
 
                 <Section id='contacto' title={t.sections.contact}>
                     <ul>

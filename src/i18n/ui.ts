@@ -44,6 +44,10 @@ const en = {
         codeOf: (part: string) => `${part} code`,
         more: 'More projects',
     },
+    timeline: {
+        projects: 'Projects:',
+        atThe: 'at the',
+    },
     searchTree: {
         level: 'Level 1: The endless corridor',
         switchLabel: 'Clause order',
@@ -136,6 +140,10 @@ const es: UI = {
         viewCode: 'Ver código',
         codeOf: (part: string) => `Código del ${part.toLowerCase()}`,
         more: 'Más proyectos',
+    },
+    timeline: {
+        projects: 'Proyectos:',
+        atThe: 'en la',
     },
     searchTree: {
         level: 'Nivel 1: El pasillo infinito',

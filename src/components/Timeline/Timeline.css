@@ -1,0 +1,127 @@
+.timeline__lead {
+    max-width: var(--columna);
+    margin-bottom: var(--space-12);
+    font-size: var(--fs-entradilla);
+    line-height: var(--lh-entradilla);
+}
+
+.timeline a {
+    color: var(--cobalto);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+}
+
+.timeline a:hover {
+    color: var(--cobalto-hover);
+}
+
+.timeline__list {
+    list-style: none;
+}
+
+/* Fecha · raíl · contenido. La línea vertical existe porque es una secuencia. */
+.tl {
+    display: grid;
+    grid-template-columns: 10rem 20px minmax(0, var(--columna));
+    column-gap: var(--space-4);
+}
+
+.tl__date {
+    padding-top: 5px;
+    font-size: var(--fs-pequeño);
+    color: var(--grafito);
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.tl__rail {
+    position: relative;
+}
+
+.tl__rail::before {
+    content: '';
+    position: absolute;
+    left: 9px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--trazo);
+}
+
+.tl:first-child .tl__rail::before {
+    top: 12px;
+}
+
+.tl:last-child .tl__rail::before {
+    bottom: auto;
+    height: 14px;
+}
+
+.tl__dot {
+    position: absolute;
+    left: 4px;
+    top: 9px;
+    width: 12px;
+    height: 12px;
+    background: var(--lienzo);
+    border: 2px solid var(--grafito);
+}
+
+.tl.is-current .tl__dot {
+    background: var(--cobalto);
+    border-color: var(--cobalto);
+}
+
+.tl__body {
+    display: grid;
+    gap: var(--space-2);
+    padding-bottom: var(--space-12);
+}
+
+.tl__title {
+    font-size: var(--fs-titulo-3);
+    line-height: var(--lh-titulo-3);
+    letter-spacing: var(--tracking-titulo-3);
+    font-weight: var(--fw-semibold);
+}
+
+.tl__place {
+    color: var(--grafito);
+    font-weight: var(--fw-regular);
+}
+
+.tl__projects {
+    font-size: var(--fs-pequeño);
+    color: var(--grafito);
+}
+
+@media (max-width: 760px) {
+    .tl {
+        grid-template-columns: 20px minmax(0, 1fr);
+    }
+
+    .tl__date {
+        grid-column: 2;
+        grid-row: 1;
+        padding-top: 0;
+        text-align: left;
+    }
+
+    .tl__rail {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+    }
+
+    .tl__body {
+        grid-column: 2;
+        padding-bottom: var(--space-8);
+    }
+
+    .tl:first-child .tl__rail::before {
+        top: 4px;
+    }
+
+    .tl__dot {
+        top: 4px;
+    }
+}
