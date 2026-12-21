@@ -1,53 +1,99 @@
+/* Lienzo: tinta sobre un lienzo de píxeles.
+   Fuente de verdad: el design system Lienzo. Los nombres coinciden con los suyos.
+
+   El tema lo fija siempre el atributo data-theme en <html> (script inline en
+   index.html + App.tsx), así que basta con :root (claro) y [data-theme='dark']. */
+
 :root {
-  /* Light mode */
-  --color-bg: var(--color-primary-2);
-  --color-surface: var(--color-neutral-1);
-  --color-surface-content: var(--color-neutral-2);
-  --color-text: var(--color-neutral-9);
-  --color-text-muted: var(--color-neutral-5);
-  --color-accent: var(--color-primary-4);
-  --color-accent-hover: var(--color-primary-3);
-  --color-accent-subtle: var(--color-primary-1);
-  --color-secondary: var(--color-secondary-5);
-  --color-secondary-hover: var(--color-secondary-6);
-  --color-border: var(--color-neutral-1);
+  color-scheme: light;
 
-  /* Typography
-     Cada tamaño tiene un papel; ningún texto usa valores sueltos.
-     xs   — micro: tooltips, contadores, badges
-     sm   — secundario: títulos de sección (en mayúsculas), fechas,
-            etiquetas y acciones
-     base — cuerpo: párrafos, texto de cards, datos de la sidebar, navegación
-     md   — títulos de card y rol del perfil
-     lg   — nombre (h1)
-     Pesos: regular para texto, semibold para títulos, etiquetas y acciones. */
-  --font-base: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --font-size-xs: 0.75rem;
-  --font-size-sm: 0.875rem;
-  --font-size-base: 1rem;
-  --font-size-md: 1.125rem;
-  --font-size-lg: 1.25rem;
-  --font-weight-regular: 400;
-  --font-weight-semibold: 600;
+  /* Color */
+  --lienzo:        #eef1f5; /* fondo de página */
+  --lamina:        #ffffff; /* superficies elevadas: panel de código, lienzo */
+  --tinta:         #1a2233; /* texto principal */
+  --grafito:       #5b6478; /* texto secundario: fechas, stack, pies */
+  --trazo:         #d3d9e3; /* separadores finos, decorativos */
+  --rejilla:       #dde2ea; /* cuadrícula del lienzo de BrushBot */
+  --cobalto:       #2d4be0; /* el único acento: enlaces, botón principal, foco */
+  --cobalto-hover: #2139b8;
+  --sobre-cobalto: #ffffff; /* texto sobre relleno cobalto */
+  --cursor:        #f2a900; /* reservado a BrushBot: cabezal y línea en ejecución */
+  --cursor-lavado: #fdefc8; /* fondo de la línea en ejecución */
+  --velo:          rgb(10 14 24 / 0.6); /* fondo de diálogos y visores */
 
-  /* Spacing */
-  --space-xs: 0.5rem;
-  --space-sm: 1rem;
-  --space-md: 2rem;
-  --space-lg: 4rem;
-  --space-xl: 8rem;
+  /* Tipografía */
+  --font-sans: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Fira Code', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Tamaños: los grandes bajan en móvil sin saltos */
+  --fs-display:    clamp(52px, 4rem + 3vw, 88px);  /* solo el nombre del hero */
+  --fs-titulo-1:   clamp(36px, 2rem + 2vw, 52px);  /* proyectos y secciones */
+  --fs-titulo-2:   clamp(28px, 1.5rem + 1.2vw, 38px); /* frases de declaración, email */
+  --fs-titulo-3:   24px;  /* puestos, subtítulos */
+  --fs-entradilla: 21px;  /* frase bajo el nombre, resumen de proyecto */
+  --fs-cuerpo:     17px;  /* párrafos, botones */
+  --fs-pequeño:    14px;  /* fechas, stack, pies; en grafito */
+  --fs-codigo:     15px;  /* solo código real */
+
+  --lh-display:    0.95;
+  --lh-titulo-1:   1.02;
+  --lh-titulo-2:   1.12;
+  --lh-titulo-3:   1.25;
+  --lh-entradilla: 1.5;
+  --lh-cuerpo:     1.6;
+  --lh-pequeño:    1.5;
+  --lh-codigo:     1.7;
+
+  --tracking-display:  -0.035em;
+  --tracking-titulo-1: -0.025em;
+  --tracking-titulo-2: -0.02em;
+  --tracking-titulo-3: -0.01em;
+
+  --fw-regular: 400;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-black: 800;
+
+  /* Espaciado */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;   /* margen lateral mínimo en móvil */
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-12: 48px;   /* margen lateral en escritorio */
+  --space-16: 64px;   /* entre secciones en móvil */
+  --space-24: 96px;   /* entre proyectos destacados */
+  --space-32: 128px;  /* entre secciones en escritorio */
+
+  /* Radios */
+  --radius-0:  0;     /* píxeles: un píxel es cuadrado */
+  --radius-sm: 6px;   /* botones, paneles */
+  --radius-lg: 14px;  /* solo imágenes */
+
+  /* Medidas */
+  --columna: 680px;   /* texto corrido, ~70 caracteres */
+  --pagina:  1200px;  /* ancho máximo de la página */
+  --pixel:   14px;    /* píxel del lienzo del hero (9px en móvil) */
+
+  /* Foco */
+  --foco: 2px solid var(--cobalto);
+  --foco-offset: 3px;
 }
 
 [data-theme='dark'] {
-  --color-bg:            var(--color-neutral-10);
-  --color-surface:       var(--color-neutral-9);
-  --color-border:        var(--color-neutral-8);
-  --color-text:          var(--color-neutral-2);
-  --color-text-muted:    var(--color-neutral-5);
-  --color-accent:        var(--color-primary-4);
-  --color-accent-hover:  var(--color-primary-6);
-  --color-accent-subtle: var(--color-primary-9);
-  --color-secondary:       var(--color-secondary-4);
-  --color-secondary-hover: var(--color-secondary-3);
-  --color-surface-content: var(--color-neutral-8);
+  color-scheme: dark;
+
+  --lienzo:        #121826;
+  --lamina:        #1a2133;
+  --tinta:         #e4e8f0;
+  --grafito:       #9aa3b5;
+  --trazo:         #2a3348;
+  --rejilla:       #222a3d;
+  --cobalto:       #7d93ff;
+  --cobalto-hover: #a3b2ff;
+  --sobre-cobalto: #121826;
+  --cursor:        #f2a900;
+  --cursor-lavado: #3b3016;
+  --velo:          rgb(4 6 12 / 0.72);
 }

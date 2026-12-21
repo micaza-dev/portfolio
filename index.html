@@ -7,7 +7,22 @@
     <title>Miguel Cazorla Zamora - Full-Stack Software Developer</title>
     <meta name="description" content="Portfolio of Miguel Cazorla Zamora, Full-Stack Developer and Computer Science student at the University of Havana. Projects in React, TypeScript, Python, .NET and Rust." />
     <meta name="author" content="Miguel Cazorla Zamora" />
-    <meta name="theme-color" content="#0f0f0f" />
+    <meta name="theme-color" content="#eef1f5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121826" media="(prefers-color-scheme: dark)" />
+    <script>
+      // Fija el tema antes del primer pintado: elección guardada o, si no hay, la del sistema.
+      (function () {
+        var theme
+        try { theme = localStorage.getItem('theme') } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        }
+        document.documentElement.setAttribute('data-theme', theme)
+      })()
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Schibsted+Grotesk:wght@400;600;700;800&display=swap" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Miguel Cazorla Zamora - Full-Stack Software Developer" />
     <meta property="og:description" content="Full-Stack Developer and Computer Science student. Projects in React, TypeScript, Python, .NET and Rust." />

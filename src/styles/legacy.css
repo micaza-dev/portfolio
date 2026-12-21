@@ -1,0 +1,35 @@
+/* TEMPORAL — alias de las variables antiguas hacia los tokens de Lienzo.
+   Mantiene funcionando los componentes que aún no se han rediseñado
+   (issues #2–#10). Cuando ningún componente use ya estos nombres, borra
+   este archivo y su @import (issue #12). */
+
+:root,
+[data-theme='dark'] {
+  --color-bg:              var(--lienzo);
+  --color-surface:         var(--lamina);
+  --color-surface-content: var(--lienzo);
+  --color-border:          var(--trazo);
+  --color-text:            var(--tinta);
+  --color-text-muted:      var(--grafito);
+  --color-accent:          var(--cobalto);
+  --color-accent-hover:    var(--cobalto-hover);
+  --color-accent-subtle:   color-mix(in srgb, var(--cobalto) 12%, var(--lienzo));
+  --color-secondary:       var(--cobalto);
+  --color-secondary-hover: var(--cobalto-hover);
+  --color-neutral-11:      #0a0e18;
+
+  --font-base:           var(--font-sans);
+  --font-size-xs:        12px;
+  --font-size-sm:        var(--fs-pequeño);
+  --font-size-base:      var(--fs-cuerpo);
+  --font-size-md:        18px;
+  --font-size-lg:        var(--fs-entradilla);
+  --font-weight-regular: var(--fw-regular);
+  --font-weight-semibold: var(--fw-semibold);
+
+  --space-xs: var(--space-2);
+  --space-sm: var(--space-4);
+  --space-md: var(--space-8);
+  --space-lg: var(--space-16);
+  --space-xl: var(--space-32);
+}
