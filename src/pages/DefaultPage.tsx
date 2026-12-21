@@ -2,7 +2,7 @@ import './DefaultPage.css'
 import Section from '../components/Section/Section'
 import TopBar from '../components/TopBar/TopBar'
 import Hero from '../components/Hero/Hero'
-import Home from '../components/Sections/Home/Home'
+import About from '../components/About/About'
 import Projects from '../components/Sections/Projects/Projects'
 import TimeLine from '../components/Sections/TimeLine/TimeLine'
 import { contact } from '../contents/contact'
@@ -26,10 +26,7 @@ export default function DefaultPage({ theme, toggleTheme }: DefaultPageProps) {
 
             <main id='contenido'>
                 <Hero />
-
-                <Section id='sobre-mi' title={t.sections.about}>
-                    <Home />
-                </Section>
+                <About />
 
                 <Section id='proyectos' title={t.sections.projects}>
                     <Projects />

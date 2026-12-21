@@ -39,6 +39,10 @@ const en = {
     skipToContent: 'Skip to content',
     sectionsNav: 'Sections',
     switchLanguage: 'Cambiar a español',
+    about: {
+        photoAlt: 'Miguel Cazorla Zamora on a balcony overlooking the sea',
+        learning: 'Right now I am learning',
+    },
     hero: {
         tagline: 'I build web applications, interpreters and games.',
         intro: 'Full-stack developer at Wamasol and Computer Science student at the University of Havana.',
@@ -106,6 +110,10 @@ const es: UI = {
     skipToContent: 'Saltar al contenido',
     sectionsNav: 'Secciones',
     switchLanguage: 'Switch to English',
+    about: {
+        photoAlt: 'Miguel Cazorla Zamora en un balcón frente al mar',
+        learning: 'Ahora mismo estoy aprendiendo',
+    },
     hero: {
         tagline: 'Construyo aplicaciones web, intérpretes y juegos.',
         intro: 'Desarrollador full-stack en Wamasol y estudiante de Ciencia de la Computación en la Universidad de La Habana.',
