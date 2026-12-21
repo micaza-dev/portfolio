@@ -7,3 +7,10 @@ export function getProjectImages(folder: string): string[] {
         .map(path => `${import.meta.env.BASE_URL}${path.slice('/public/'.length)}`)
         .sort()
 }
+
+// La captura `name` (sin extensión) de la carpeta, o la primera por orden alfabético.
+export function getProjectImage(folder: string, name?: string): string | undefined {
+    const images = getProjectImages(folder)
+    if (!name) return images[0]
+    return images.find(src => src.slice(src.lastIndexOf('/') + 1).replace(/\.[^.]+$/, '') === name)
+}

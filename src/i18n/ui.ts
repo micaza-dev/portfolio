@@ -39,6 +39,11 @@ const en = {
     skipToContent: 'Skip to content',
     sectionsNav: 'Sections',
     switchLanguage: 'Cambiar a español',
+    projects: {
+        viewCode: 'View code',
+        codeOf: (part: string) => `${part} code`,
+        more: 'More projects',
+    },
     about: {
         photoAlt: 'Miguel Cazorla Zamora on a balcony overlooking the sea',
         learning: 'Right now I am learning',
@@ -110,6 +115,11 @@ const es: UI = {
     skipToContent: 'Saltar al contenido',
     sectionsNav: 'Secciones',
     switchLanguage: 'Switch to English',
+    projects: {
+        viewCode: 'Ver código',
+        codeOf: (part: string) => `Código del ${part.toLowerCase()}`,
+        more: 'Más proyectos',
+    },
     about: {
         photoAlt: 'Miguel Cazorla Zamora en un balcón frente al mar',
         learning: 'Ahora mismo estoy aprendiendo',

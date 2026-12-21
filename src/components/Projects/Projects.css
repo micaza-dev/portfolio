@@ -1,0 +1,27 @@
+.projects__featured {
+    display: grid;
+    gap: var(--space-24);
+}
+
+.projects__more-title {
+    margin-block: var(--space-24) var(--space-6);
+    font-size: var(--fs-titulo-3);
+    line-height: var(--lh-titulo-3);
+    letter-spacing: var(--tracking-titulo-3);
+    font-weight: var(--fw-semibold);
+}
+
+.projects__more {
+    display: grid;
+    gap: var(--space-4);
+}
+
+@media (max-width: 760px) {
+    .projects__featured {
+        gap: var(--space-16);
+    }
+
+    .projects__more-title {
+        margin-top: var(--space-16);
+    }
+}
