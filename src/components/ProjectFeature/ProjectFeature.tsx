@@ -1,4 +1,3 @@
-import type { ReactNode } from 'react'
 import './ProjectFeature.css'
 import type { Project } from '../../contents/projects'
 import type { FeaturedDetails } from '../../contents/featured'
@@ -9,11 +8,9 @@ import { projectId } from '../../lib/projectId'
 interface ProjectFeatureProps {
     project: Project
     details: FeaturedDetails
-    // Sustituye a la captura (p. ej. la figura de closed-world).
-    media?: ReactNode
 }
 
-export default function ProjectFeature({ project, details, media }: ProjectFeatureProps) {
+export default function ProjectFeature({ project, details }: ProjectFeatureProps) {
     const { t, l, tag } = useLanguage()
     const image = project.imageFolder ? getProjectImage(project.imageFolder, details.image) : undefined
     const stack = [...new Set([project.language, ...project.tags])].map(tag)
@@ -24,7 +21,7 @@ export default function ProjectFeature({ project, details, media }: ProjectFeatu
 
     return (
         <article id={projectId(project.name)} className='feature' aria-labelledby={titleId}>
-            {media ?? (image && (
+            {image && (
                 <img
                     className='feature__image'
                     src={image.src}
@@ -36,7 +33,7 @@ export default function ProjectFeature({ project, details, media }: ProjectFeatu
                     loading='lazy'
                     decoding='async'
                 />
-            ))}
+            )}
 
             <div className='feature__body'>
                 <div className='feature__intro'>

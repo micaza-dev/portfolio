@@ -37,26 +37,6 @@ export const featured: Record<string, FeaturedDetails> = {
             es: 'Vista Hoy de Astarship en una tableta: el recorrido del día con horarios y un mapa de La Habana',
         },
     },
-    'closed-world': {
-        tagline: {
-            en: 'A puzzle game where every level is a Prolog program you cannot rewrite, only change how it runs.',
-            es: 'Un juego de puzles donde cada nivel es un programa en Prolog que no puedes reescribir, solo cambiar cómo se ejecuta.',
-        },
-        role: [
-            {
-                en: 'I wrote a step-by-step Prolog interpreter in Prolog, with backtracking, cut and negation as failure made explicit and checked against SWI-Prolog.',
-                es: 'Escribí un intérprete paso a paso de Prolog en Prolog, con el backtracking, el corte y la negación por fallo explícitos y verificado contra SWI-Prolog.',
-            },
-            {
-                en: 'I built the Haskell terminal interface that draws the search tree as a dungeon the adventurer walks through.',
-                es: 'Hice la interfaz de terminal en Haskell que dibuja el árbol de búsqueda como una mazmorra que recorre el aventurero.',
-            },
-            {
-                en: 'I designed the levels around one concept each: clause order, cut scope, negation as failure, goal order.',
-                es: 'Diseñé cada nivel en torno a un concepto: orden de cláusulas, alcance del corte, negación por fallo, orden de los objetivos.',
-            },
-        ],
-    },
     'BrushBot-3000': {
         tagline: {
             en: 'A pixel-art editor driven by BrushScript, a small language of my own, with a bot that paints live on a canvas.',

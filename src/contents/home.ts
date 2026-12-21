@@ -34,7 +34,7 @@ export const home = {
         { label: { en: 'Tools', es: 'Herramientas' }, items: ['Docker', 'Linux', 'Vitest', 'Godot'] },
     ] as SkillGroup[],
     // Nombres de `projects.ts` que se presentan en grande, en este orden.
-    featuredProjects: ['Astarship', 'closed-world', 'BrushBot-3000', 'Shelfie', 'Mistborn Maze'],
+    featuredProjects: ['Astarship', 'BrushBot-3000', 'Shelfie', 'Mistborn Maze'],
     education: {
         degree: { en: 'BSc in Computer Science', es: 'Licenciatura en Ciencia de la Computación' },
         institution: { en: 'University of Havana', es: 'Universidad de La Habana' },
