@@ -11,10 +11,6 @@
     font-weight: var(--fw-semibold);
 }
 
-.projects__more {
-    display: grid;
-    gap: var(--space-4);
-}
 
 @media (max-width: 760px) {
     .projects__featured {

@@ -1,7 +1,7 @@
 import './Projects.css'
 import Section from '../Section/Section'
 import ProjectFeature from '../ProjectFeature/ProjectFeature'
-import ProjectCard from '../ProjectCard/ProjectCard'
+import ProjectRow from '../ProjectRow/ProjectRow'
 import SearchTree from '../SearchTree/SearchTree'
 import { projects, type Project } from '../../contents/projects'
 import { featured } from '../../contents/featured'
@@ -31,9 +31,9 @@ export default function Projects() {
             </div>
 
             <h3 className='projects__more-title'>{t.projects.more}</h3>
-            <div className='projects__more'>
-                {otherProjects.map(project => <ProjectCard key={project.name} project={project} />)}
-            </div>
+            <ul className='rows'>
+                {otherProjects.map(project => <ProjectRow key={project.name} project={project} />)}
+            </ul>
         </Section>
     )
 }

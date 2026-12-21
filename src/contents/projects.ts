@@ -15,6 +15,8 @@ export interface Project {
     forks: number
     tags: string[]
     imageFolder?: string
+    // Una línea (≤ 70 caracteres) para el índice de "Más proyectos".
+    short?: Localized
 }
 
 export const projects: Project[] = [
@@ -45,6 +47,7 @@ export const projects: Project[] = [
     },
     {
         name: 'portfolio',
+        short: { en: 'This site: React 19, TypeScript and Vite, in two languages.', es: 'Esta web: React 19, TypeScript y Vite, en dos idiomas.' },
         description: {
             en: 'Personal developer portfolio built with React 19, TypeScript and Vite, with a component-based architecture, typed content files, light/dark theming and English/Spanish support.',
             es: 'Portafolio personal construido con React 19, TypeScript y Vite, con una arquitectura basada en componentes, archivos de contenido tipados, tema claro/oscuro y soporte en inglés y español.',
@@ -57,6 +60,7 @@ export const projects: Project[] = [
     },
     {
         name: 'damero',
+        short: { en: 'Styled QR codes with your logo, fully in the browser.', es: 'Códigos QR con estilo y tu logo, todo en el navegador.' },
         description: {
             en: 'Client-side QR code generator built with React 19, TypeScript and Vite: renders styled QR codes through qr-code-styling, composes raster or SVG logos over the PNG and SVG exports, and keeps a FIFO localStorage history. Fully static, with no backend and no network calls, so the user\'s logo never leaves the browser.',
             es: 'Generador de códigos QR en el cliente construido con React 19, TypeScript y Vite: genera códigos QR con estilo mediante qr-code-styling, compone logos raster o SVG sobre las exportaciones PNG y SVG, y guarda un historial FIFO en localStorage. Totalmente estático, sin backend ni llamadas de red, así que el logo del usuario nunca sale del navegador.',
@@ -70,6 +74,7 @@ export const projects: Project[] = [
     },
     {
         name: 'ToDo',
+        short: { en: 'To-do app with a .NET 10 API, PostgreSQL and React.', es: 'Lista de tareas con API en .NET 10, PostgreSQL y React.' },
         description: {
             en: 'Full-stack to-do application with a .NET 10 minimal-API backend that queries PostgreSQL directly through Npgsql, a React 19 + TypeScript frontend consuming it via a typed API client, and a Dockerized database, covering full CRUD over the task list.',
             es: 'Aplicación de tareas full-stack con un backend de API mínima en .NET 10 que consulta PostgreSQL directamente mediante Npgsql, un frontend en React 19 + TypeScript que la consume a través de un cliente de API tipado y una base de datos en Docker, con CRUD completo sobre la lista de tareas.',
@@ -124,6 +129,7 @@ export const projects: Project[] = [
     },
     {
         name: 'Proyecto-SMIPS-2025-2026',
+        short: { en: 'Simplified MIPS processor in Logisim with a Python test harness.', es: 'Procesador MIPS simplificado en Logisim con pruebas en Python.' },
         description: {
             en: 'Simplified MIPS processor (S-MIPS) implemented in Logisim, validated by a Python-based test harness with an assembler, test runner and cost evaluator that checks correctness.',
             es: 'Procesador MIPS simplificado (S-MIPS) implementado en Logisim y validado con un arnés de pruebas en Python que incluye ensamblador, ejecutor de pruebas y evaluador de coste para comprobar su corrección.',
@@ -137,6 +143,7 @@ export const projects: Project[] = [
     },
     {
         name: 'data-structures-and-algorithms',
+        short: { en: 'C++ competitive programming library: trees, DSU and graphs.', es: 'Biblioteca de programación competitiva en C++: árboles, DSU, grafos.' },
         description: {
             en: 'Competitive-programming C++ library implementing advanced structures (segment trees, binary trie, DSU) and graph algorithms including Dijkstra, Floyd-Warshall, Ford-Fulkerson, Tarjan, KMP and more.',
             es: 'Biblioteca de programación competitiva en C++ que implementa estructuras avanzadas (segment trees, binary trie, DSU) y algoritmos de grafos como Dijkstra, Floyd-Warshall, Ford-Fulkerson, Tarjan, KMP y más.',
@@ -149,6 +156,7 @@ export const projects: Project[] = [
     },
     {
         name: 'dsa-with-rust',
+        short: { en: 'Data structures and graph algorithms in Rust, with doc-tests.', es: 'Estructuras de datos y algoritmos de grafos en Rust, con doc-tests.' },
         description: {
             en: 'Rust library crate implementing DSU, Trie, Segment Tree and graph structures (adjacency list and matrix) with algorithms including BFS, DFS and KMP, O(log n) range queries, and full rustdoc documentation with comprehensive doc-tests.',
             es: 'Crate de biblioteca en Rust que implementa DSU, Trie, Segment Tree y estructuras de grafos (lista y matriz de adyacencia) con algoritmos como BFS, DFS y KMP, consultas de rango en O(log n) y documentación completa con rustdoc y doc-tests exhaustivos.',
@@ -161,6 +169,7 @@ export const projects: Project[] = [
     },
     {
         name: 'web-server',
+        short: { en: 'Multithreaded HTTP/1.1 server using only the standard library.', es: 'Servidor HTTP/1.1 multihilo solo con la biblioteca estándar.' },
         description: {
             en: 'Multithreaded HTTP/1.1 web server built from scratch in Rust using only the standard library (TcpListener, TcpStream and a custom thread pool) capable of serving static files and handling concurrent connections.',
             es: 'Servidor web HTTP/1.1 multihilo construido desde cero en Rust usando solo la biblioteca estándar (TcpListener, TcpStream y un pool de hilos propio), capaz de servir archivos estáticos y atender conexiones concurrentes.',
@@ -173,6 +182,7 @@ export const projects: Project[] = [
     },
     {
         name: 'QR-Generator',
+        short: { en: 'Command-line QR generator that embeds a centered logo.', es: 'Generador de QR por línea de comandos con un logo en el centro.' },
         description: {
             en: 'Python CLI tool that generates customized QR codes using qrcode and Pillow, embedding a centered logo via LANCZOS resampling and ERROR_CORRECT_H error correction to preserve scannability despite the image overlay.',
             es: 'Herramienta CLI en Python que genera códigos QR personalizados con qrcode y Pillow, incrustando un logo centrado mediante remuestreo LANCZOS y corrección de errores ERROR_CORRECT_H para mantener la legibilidad pese a la imagen superpuesta.',
@@ -185,6 +195,7 @@ export const projects: Project[] = [
     },
     {
         name: 'Riemann-Integrable',
+        short: { en: 'LaTeX proof of Riemann, Darboux and Cauchy integrability.', es: 'Prueba en LaTeX de la integrabilidad de Riemann, Darboux y Cauchy.' },
         description: {
             en: 'Academic LaTeX paper proving the equivalence of Riemann, Darboux and Cauchy integrability with formal epsilon-delta proofs, accompanied by a Python visualization (NumPy, Matplotlib, SymPy) that animates Darboux sums in real time with configurable functions and partition counts.',
             es: 'Artículo académico en LaTeX que demuestra la equivalencia de la integrabilidad de Riemann, Darboux y Cauchy con demostraciones formales épsilon-delta, acompañado de una visualización en Python (NumPy, Matplotlib, SymPy) que anima las sumas de Darboux en tiempo real con funciones y número de particiones configurables.',
@@ -197,6 +208,7 @@ export const projects: Project[] = [
     },
     {
         name: 'minigrep',
+        short: { en: 'A small grep in Rust, with case-insensitive search.', es: 'Un grep pequeño en Rust, con búsqueda sin distinguir mayúsculas.' },
         description: {
             en: 'Command-line grep-like tool built in Rust that searches for a query string within a file, supporting case-sensitive and case-insensitive matching via an environment variable flag. Covers error handling with Result, trait-based abstraction, and unit testing, implemented without external dependencies.',
             es: 'Herramienta de línea de comandos al estilo de grep construida en Rust que busca una cadena dentro de un archivo, con búsqueda sensible o insensible a mayúsculas mediante una variable de entorno. Cubre manejo de errores con Result, abstracción mediante traits y pruebas unitarias, sin dependencias externas.',
@@ -209,6 +221,7 @@ export const projects: Project[] = [
     },
     {
         name: 'ODEs-NumMath-Project',
+        short: { en: 'ODE solvers and phase plane analysis in Jupyter notebooks.', es: 'Solucionadores de EDO y análisis de plano de fase en Jupyter.' },
         description: {
             en: 'Numerical mathematics project implementing ODE solvers and phase plane analysis using Python\'s scientific stack (NumPy, SciPy, Matplotlib and SymPy) with interactive Jupyter notebooks for visualizing solution trajectories and stability regions.',
             es: 'Proyecto de matemática numérica que implementa solucionadores de EDO y análisis de plano de fase con el stack científico de Python (NumPy, SciPy, Matplotlib y SymPy), con notebooks interactivos de Jupyter para visualizar trayectorias de soluciones y regiones de estabilidad.',
