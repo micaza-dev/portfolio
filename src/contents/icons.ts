@@ -8,6 +8,9 @@
 //        curl -sL "https://go-skill-icons.vercel.app/api/icons?i=<slug>" \
 //             -o public/icons/<slug>.svg
 //   3. Add an entry below mapping the display name to the slug.
+//
+// `prolog.svg` is not in that catalog: it wraps the devicon Prolog logo
+// (devicons/devicon v2.16.0) in the same rounded tile as the other icons.
 
 const iconSlugs: Record<string, string> = {
     TypeScript: 'typescript',
@@ -15,6 +18,10 @@ const iconSlugs: Record<string, string> = {
     'C++': 'cpp',
     C: 'c',
     Rust: 'rust',
+    Haskell: 'haskell',
+    Prolog: 'prolog',
+    Matplotlib: 'matplotlib',
+    SciPy: 'scipy',
     Python: 'python',
     TeX: 'latex',
     React: 'react',
