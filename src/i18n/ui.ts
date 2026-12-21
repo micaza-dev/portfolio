@@ -48,6 +48,22 @@ const en = {
         projects: 'Projects:',
         atThe: 'at the',
     },
+    contact: {
+        lead: 'If you have a role or a project where I could fit, write to me.',
+        copyEmail: 'Copy email',
+        writeEmail: 'Open in your email app',
+        emailCopied: 'Email copied',
+        phoneCopied: 'Phone copied',
+        selected: 'Selected: press Ctrl+C to copy it',
+        copy: 'Copy',
+        phone: 'Phone',
+        location: 'Location',
+        elsewhere: 'Elsewhere',
+    },
+    footer: {
+        builtWith: 'Built with React and TypeScript.',
+        source: 'Source code',
+    },
     searchTree: {
         level: 'Level 1: The endless corridor',
         switchLabel: 'Clause order',
@@ -144,6 +160,22 @@ const es: UI = {
     timeline: {
         projects: 'Proyectos:',
         atThe: 'en la',
+    },
+    contact: {
+        lead: 'Si tienes un puesto o un proyecto en el que pueda encajar, escríbeme.',
+        copyEmail: 'Copiar email',
+        writeEmail: 'Abrir en tu correo',
+        emailCopied: 'Email copiado',
+        phoneCopied: 'Teléfono copiado',
+        selected: 'Seleccionado: pulsa Ctrl+C para copiarlo',
+        copy: 'Copiar',
+        phone: 'Teléfono',
+        location: 'Ubicación',
+        elsewhere: 'En otros sitios',
+    },
+    footer: {
+        builtWith: 'Hecho con React y TypeScript.',
+        source: 'Código fuente',
     },
     searchTree: {
         level: 'Nivel 1: El pasillo infinito',

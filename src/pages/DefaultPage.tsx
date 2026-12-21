@@ -1,11 +1,10 @@
-import './DefaultPage.css'
-import Section from '../components/Section/Section'
 import TopBar from '../components/TopBar/TopBar'
 import Hero from '../components/Hero/Hero'
 import About from '../components/About/About'
 import Projects from '../components/Projects/Projects'
 import Timeline from '../components/Timeline/Timeline'
-import { contact } from '../contents/contact'
+import Contact from '../components/Contact/Contact'
+import Footer from '../components/Footer/Footer'
 import { useLanguage } from '../i18n/language'
 import { useHashOnLoad } from '../hooks/useHashOnLoad'
 
@@ -16,7 +15,7 @@ interface DefaultPageProps {
 
 // Una sola página: cada sección tiene su ancla y se llega a ella con scroll.
 export default function DefaultPage({ theme, toggleTheme }: DefaultPageProps) {
-    const { t, l, lang } = useLanguage()
+    const { t } = useLanguage()
     useHashOnLoad()
 
     return (
@@ -27,23 +26,12 @@ export default function DefaultPage({ theme, toggleTheme }: DefaultPageProps) {
             <main id='contenido'>
                 <Hero />
                 <About />
-
                 <Projects />
-
                 <Timeline />
-
-                <Section id='contacto' title={t.sections.contact}>
-                    <ul>
-                        <li>{contact.email}</li>
-                        <li>{contact.phone}</li>
-                        <li>{l(contact.location)}</li>
-                        {contact.socials.map(s => (
-                            <li key={s.name}><a href={s.url} target='_blank' rel='noopener noreferrer'>{s.name}</a></li>
-                        ))}
-                        <li><a href={l(contact.cvUrl)} download={`Miguel-Cazorla-Zamora-CV-${lang}.pdf`}>{t.downloadCv}</a></li>
-                    </ul>
-                </Section>
+                <Contact />
             </main>
+
+            <Footer />
         </>
     )
 }
