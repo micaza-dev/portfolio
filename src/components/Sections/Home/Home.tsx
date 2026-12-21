@@ -6,12 +6,6 @@ import { projects } from '../../../contents/projects'
 import { getIcon } from '../../../contents/icons'
 import { useLanguage } from '../../../i18n/language'
 
-interface HomeProps {
-    onNavigate: (i: number) => void
-}
-
-const PROJECTS_TAB = 1
-const TIMELINE_TAB = 2
 
 // Solo la experiencia laboral: la formación tiene su propio bloque y el
 // recorrido completo está en TimeLine.
@@ -37,7 +31,7 @@ function Tags({ items }: { items: string[] }) {
     )
 }
 
-export default function Home({ onNavigate }: HomeProps) {
+export default function Home() {
     const { t, l, period } = useLanguage()
     const featured = home.featuredProjects
         .map(name => projects.find(p => p.name === name))
@@ -67,9 +61,9 @@ export default function Home({ onNavigate }: HomeProps) {
                     <section className='home__block'>
                         <div className='home__heading'>
                             <h2 className='home__title'>{t.sections.experience}</h2>
-                            <button type='button' className='home__more' onClick={() => onNavigate(TIMELINE_TAB)}>
+                            <a className='home__more' href='#trayectoria'>
                                 {t.fullTimeline}
-                            </button>
+                            </a>
                         </div>
                         <ul className='home__list'>
                             {work.map(exp => (
@@ -130,9 +124,9 @@ export default function Home({ onNavigate }: HomeProps) {
             <section className='home__block'>
                 <div className='home__heading'>
                     <h2 className='home__title'>{t.sections.relevantProjects}</h2>
-                    <button type='button' className='home__more' onClick={() => onNavigate(PROJECTS_TAB)}>
+                    <a className='home__more' href='#proyectos'>
                         {t.allProjects}
-                    </button>
+                    </a>
                 </div>
                 <div className='home__list'>
                     {featured.map(project => (

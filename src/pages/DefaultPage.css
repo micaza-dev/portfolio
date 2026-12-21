@@ -1,23 +1,23 @@
-.page {
-    display: grid;
-    grid-template-columns: clamp(240px, 22vw, 320px) minmax(0, 1fr);
-    height: 100%;
-    box-sizing: border-box;
-    overflow: hidden;
+/* Provisional hasta la barra superior (issue #3). */
+.page-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    height: var(--topbar-h);
+    padding-inline: var(--gutter);
+    background: var(--lienzo);
 }
 
-.content {
-    background: var(--color-surface-content);
-    min-width: 0;
-    overflow-y: auto;
-    overscroll-behavior: contain;
+.page-header__name {
+    margin-right: auto;
+    color: var(--tinta);
+    font-weight: var(--fw-bold);
+    text-decoration: none;
 }
 
-/* Por debajo de dos columnas la sidebar se convierte en cabecera y el
-   contenido ocupa el resto del alto disponible. */
-@media (max-width: 900px) {
-    .page {
-        grid-template-columns: minmax(0, 1fr);
-        grid-template-rows: auto minmax(0, 1fr);
-    }
+main {
+    padding-block-end: var(--section-gap);
 }

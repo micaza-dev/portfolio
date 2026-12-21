@@ -1,0 +1,19 @@
+.section {
+    padding-block-start: var(--section-gap);
+    /* La barra superior es fija: al saltar a un ancla el título queda visible. */
+    scroll-margin-top: calc(var(--topbar-h) + env(safe-area-inset-top, 0px));
+}
+
+.section__inner {
+    max-width: calc(var(--pagina) + 2 * var(--gutter));
+    margin-inline: auto;
+    padding-inline: max(var(--gutter), env(safe-area-inset-left, 0px)) max(var(--gutter), env(safe-area-inset-right, 0px));
+}
+
+.section__title {
+    font-size: var(--fs-titulo-1);
+    line-height: var(--lh-titulo-1);
+    letter-spacing: var(--tracking-titulo-1);
+    font-weight: var(--fw-bold);
+    margin-block-end: var(--space-12);
+}

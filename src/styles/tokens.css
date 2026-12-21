@@ -76,9 +76,22 @@
   --pagina:  1200px;  /* ancho máximo de la página */
   --pixel:   14px;    /* píxel del lienzo del hero (9px en móvil) */
 
+  /* Layout de página */
+  --gutter:      var(--space-12);   /* margen lateral */
+  --section-gap: var(--space-32);   /* entre secciones */
+  --topbar-h:    64px;
+
   /* Foco */
   --foco: 2px solid var(--cobalto);
   --foco-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --gutter:      var(--space-4);
+    --section-gap: var(--space-16);
+    --topbar-h:    56px;
+  }
 }
 
 [data-theme='dark'] {
