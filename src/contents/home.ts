@@ -42,8 +42,8 @@ export const home = {
             institutionUrl: 'https://uh.cu',
             startDate: '2024-09',
             summary: {
-                en: 'Currently in 3rd year (5th semester), with coursework in algorithms, data structures, databases and operating systems.',
-                es: 'Actualmente en 3er año (5to semestre), con asignaturas de algoritmos, estructuras de datos, bases de datos y sistemas operativos.',
+                en: 'Currently in 3rd year, with the 5th semester completed. Coursework in algorithms, data structures, databases, software engineering, computer networks, operating systems, declarative programming and optimization.',
+                es: 'Actualmente en 3er año, con el 5to semestre aprobado. Asignaturas de algoritmos, estructuras de datos, bases de datos, ingeniería de software, redes de computadoras, sistemas operativos, programación declarativa y optimización.',
             },
         },
     ] as Education[],

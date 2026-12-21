@@ -37,6 +37,20 @@ export const experiences: Experience[] = [
     },
     {
         kind: 'study',
+        title: { en: 'BSc CS 5th Semester', es: 'Lic. en CC, 5to semestre' },
+        company: { en: 'University of Havana', es: 'Universidad de La Habana' },
+        companyUrl: 'https://uh.cu',
+        startDate: '2026-09',
+        endDate: '2026-12',
+        description: {
+            en: 'First term of 3rd year: Databases II, Software Engineering, Statistics, Computer Networks, Declarative Programming and Optimization Models. Built Astarship, a full-stack itinerary platform, as the joint project for Databases II and Software Engineering, and Closed World, a puzzle game driven by a step-by-step Prolog interpreter, for Declarative Programming. Continued part-time work at Wamasol throughout.',
+            es: 'Primer semestre de 3er año: Bases de Datos II, Ingeniería de Software, Estadística, Redes de Computadoras, Programación Declarativa y Modelos de Optimización. Construí Astarship, una plataforma full-stack de itinerarios, como proyecto conjunto de Bases de Datos II e Ingeniería de Software, y Closed World, un juego de puzles basado en un intérprete paso a paso de Prolog, para Programación Declarativa. Seguí trabajando a tiempo parcial en Wamasol durante todo el periodo.',
+        },
+        technologies: ['Python', 'FastAPI', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'Prolog', 'Haskell'],
+        projectNames: ['Astarship', 'closed-world'],
+    },
+    {
+        kind: 'study',
         title: { en: 'Independent Study', es: 'Estudio independiente' },
         prep: { en: 'during', es: 'durante las' },
         company: { en: 'Summer Break', es: 'Vacaciones de Verano' },
