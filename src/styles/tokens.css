@@ -74,7 +74,7 @@
   /* Medidas */
   --columna: 680px;   /* texto corrido, ~70 caracteres */
   --pagina:  1200px;  /* ancho máximo de la página */
-  --pixel:   14px;    /* píxel del lienzo del hero (9px en móvil) */
+  --pixel:   16px;    /* píxel máximo del lienzo del hero; baja si no cabe */
 
   /* Layout de página */
   --gutter:      var(--space-12);   /* margen lateral */

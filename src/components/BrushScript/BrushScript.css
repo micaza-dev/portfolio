@@ -1,0 +1,117 @@
+.brush {
+    display: grid;
+    grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+    gap: var(--space-8);
+    align-items: center;
+}
+
+.brush__code {
+    margin: 0;
+    max-height: 300px;
+    overflow: auto;
+    padding-block: var(--space-3);
+    background: var(--lamina);
+    border: 1px solid var(--trazo);
+    border-radius: var(--radius-sm);
+    font: var(--fw-regular) var(--fs-codigo)/var(--lh-codigo) var(--font-mono);
+    color: var(--tinta);
+    scrollbar-width: thin;
+}
+
+.brush__line {
+    display: grid;
+    grid-template-columns: 3.2em 1fr;
+    padding-right: var(--space-4);
+    white-space: pre;
+}
+
+.brush__line code {
+    font: inherit;
+}
+
+.brush__num {
+    position: relative;
+    padding-right: var(--space-4);
+    color: var(--grafito);
+    text-align: right;
+    user-select: none;
+}
+
+.brush__line.is-current {
+    background: var(--cursor-lavado);
+}
+
+/* La marca ▶ ámbar de la línea en ejecución. */
+.brush__line.is-current .brush__num::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 50%;
+    translate: 0 -50%;
+    border-left: 7px solid var(--cursor);
+    border-block: 5px solid transparent;
+}
+
+.brush__label {
+    color: var(--cobalto);
+    font-weight: 500;
+}
+
+.brush__string {
+    color: var(--grafito);
+}
+
+.brush__stage {
+    display: grid;
+    gap: var(--space-2);
+    justify-items: start;
+    min-width: 0;
+}
+
+.brush__canvas {
+    display: block;
+    image-rendering: pixelated;
+    border-radius: var(--radius-0);
+}
+
+.brush__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+    align-items: baseline;
+    min-height: 1.5em;
+    font-size: var(--fs-pequeño);
+    color: var(--grafito);
+    font-variant-numeric: tabular-nums;
+}
+
+.brush__replay {
+    padding: 0;
+    background: none;
+    border: 0;
+    color: var(--cobalto);
+    font: var(--fw-semibold) var(--fs-pequeño)/var(--lh-pequeño) var(--font-sans);
+    cursor: pointer;
+}
+
+.brush__replay:hover {
+    color: var(--cobalto-hover);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* En móvil el lienzo va primero y del código solo se ven tres líneas. */
+@media (max-width: 860px) {
+    .brush {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-4);
+    }
+
+    .brush__stage {
+        order: -1;
+    }
+
+    .brush__code {
+        max-height: calc(3 * var(--lh-codigo) * var(--fs-codigo) + 2 * var(--space-3));
+    }
+}

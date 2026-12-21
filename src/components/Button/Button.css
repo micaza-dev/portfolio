@@ -1,0 +1,33 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-6);
+    border-radius: var(--radius-sm);
+    border: 1.5px solid transparent;
+    font: var(--fw-semibold) var(--fs-cuerpo)/1.2 var(--font-sans);
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn--primary {
+    background: var(--cobalto);
+    color: var(--sobre-cobalto);
+}
+
+.btn--primary:hover {
+    background: var(--cobalto-hover);
+}
+
+.btn--quiet {
+    background: transparent;
+    color: var(--cobalto);
+    padding-inline: 0;
+}
+
+.btn--quiet:hover {
+    color: var(--cobalto-hover);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}

@@ -1,6 +1,7 @@
 import './DefaultPage.css'
 import Section from '../components/Section/Section'
 import TopBar from '../components/TopBar/TopBar'
+import Hero from '../components/Hero/Hero'
 import Home from '../components/Sections/Home/Home'
 import Projects from '../components/Sections/Projects/Projects'
 import TimeLine from '../components/Sections/TimeLine/TimeLine'
@@ -24,10 +25,7 @@ export default function DefaultPage({ theme, toggleTheme }: DefaultPageProps) {
             <TopBar theme={theme} toggleTheme={toggleTheme} />
 
             <main id='contenido'>
-                <Section id='inicio'>
-                    <h1>Miguel Cazorla Zamora</h1>
-                    <p>{t.role}</p>
-                </Section>
+                <Hero />
 
                 <Section id='sobre-mi' title={t.sections.about}>
                     <Home />
