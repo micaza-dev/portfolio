@@ -111,6 +111,7 @@ const es: UI = {
         'Numerical Analysis': 'Análisis numérico',
         'Numerical Methods': 'Métodos numéricos',
         'File I/O': 'E/S de archivos',
+        'Logic Programming': 'Programación lógica',
     },
 }
 

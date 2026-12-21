@@ -32,6 +32,18 @@ export const projects: Project[] = [
         imageFolder: 'Astarship'
     },
     {
+        name: 'closed-world',
+        description: {
+            en: 'Puzzle game where every level is a Prolog program whose search order keeps the adventurer from the treasure: you cannot rewrite it, only change how it runs. Powered by a step-by-step Prolog interpreter written in Prolog, with explicit backtracking, cut and negation as failure, verified against SWI-Prolog, and a Haskell terminal UI that draws the search tree as a dungeon.',
+            es: 'Juego de puzles donde cada nivel es un programa en Prolog cuyo orden de búsqueda impide al aventurero llegar al tesoro: no puedes reescribirlo, solo cambiar cómo se ejecuta. Lo mueve un intérprete paso a paso de Prolog escrito en Prolog, con backtracking, corte y negación por fallo explícitos, verificado contra SWI-Prolog, y una interfaz de terminal en Haskell que dibuja el árbol de búsqueda como una mazmorra.',
+        },
+        url: 'https://github.com/micaza-dev/closed-world',
+        language: 'Prolog',
+        stars: 0,
+        forks: 0,
+        tags: ['Haskell', 'Interpreter', 'Logic Programming', 'Game Dev'],
+    },
+    {
         name: 'portfolio',
         description: {
             en: 'Personal developer portfolio built with React 19, TypeScript and Vite, with a component-based architecture, typed content files, light/dark theming and English/Spanish support.',
