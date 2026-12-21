@@ -27,7 +27,11 @@ export default function ProjectFeature({ project, details, media }: ProjectFeatu
             {media ?? (image && (
                 <img
                     className='feature__image'
-                    src={image}
+                    src={image.src}
+                    srcSet={image.srcSet}
+                    sizes='(max-width: 760px) calc(100vw - 32px), (max-width: 1296px) calc(100vw - 96px), 1200px'
+                    width={1600}
+                    height={900}
                     alt={details.imageAlt ? l(details.imageAlt) : ''}
                     loading='lazy'
                     decoding='async'

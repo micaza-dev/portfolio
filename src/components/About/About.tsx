@@ -12,7 +12,8 @@ export default function About() {
             <div className='about__layout'>
                 <img
                     className='about__photo'
-                    src={`${import.meta.env.BASE_URL}images/hero.jpg`}
+                    src={`${import.meta.env.BASE_URL}images/miguel-160.webp`}
+                    srcSet={`${import.meta.env.BASE_URL}images/miguel-160.webp 1x, ${import.meta.env.BASE_URL}images/miguel-320.webp 2x`}
                     alt={t.about.photoAlt}
                     width={160}
                     height={160}
