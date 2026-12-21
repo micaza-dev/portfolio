@@ -11,7 +11,7 @@ export const contact = {
     } as Localized,
     socials: [
         { name: 'GitHub',    url: 'https://github.com/micaza-dev' },
-        { name: 'LinkedIn',  url: 'https://www.linkedin.com/in/miguel-zamora-3005523aa/' },
+        { name: 'LinkedIn',  url: 'https://www.linkedin.com/in/miguel-cazorla-zamora-073881457/' },
         { name: 'Telegram',  url: 'https://t.me/andr_migue' },
         // Discord oculto hasta tener el ID numérico (discord.com/users/<ID>).
         // { name: 'Discord',   url: 'https://discord.com/users/<ID>' },
