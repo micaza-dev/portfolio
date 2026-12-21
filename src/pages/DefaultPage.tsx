@@ -1,6 +1,6 @@
 import './DefaultPage.css'
 import Section from '../components/Section/Section'
-import LanguageSelect from '../components/LanguageSelect/LanguageSelect'
+import TopBar from '../components/TopBar/TopBar'
 import Home from '../components/Sections/Home/Home'
 import Projects from '../components/Sections/Projects/Projects'
 import TimeLine from '../components/Sections/TimeLine/TimeLine'
@@ -21,13 +21,7 @@ export default function DefaultPage({ theme, toggleTheme }: DefaultPageProps) {
     return (
         <>
             <a className='skip-link' href='#contenido'>{t.skipToContent}</a>
-            <header className='page-header'>
-                <a href='#inicio' className='page-header__name'>Miguel Cazorla</a>
-                <LanguageSelect />
-                <button type='button' onClick={toggleTheme} aria-label={t.switchTheme[theme]}>
-                    {theme === 'light' ? '☾' : '☀'}
-                </button>
-            </header>
+            <TopBar theme={theme} toggleTheme={toggleTheme} />
 
             <main id='contenido'>
                 <Section id='inicio'>

@@ -1,0 +1,102 @@
+.topbar {
+    position: sticky;
+    top: env(safe-area-inset-top, 0px);
+    z-index: 20;
+    background: color-mix(in srgb, var(--lienzo) 86%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--trazo);
+}
+
+/* La franja del notch, por encima de la barra, con el mismo fondo. */
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0 0 auto;
+    height: env(safe-area-inset-top, 0px);
+    z-index: 21;
+    background: var(--lienzo);
+}
+
+.topbar__inner {
+    display: flex;
+    align-items: center;
+    gap: var(--space-8);
+    height: var(--topbar-h);
+    max-width: calc(var(--pagina) + 2 * var(--gutter));
+    margin-inline: auto;
+    padding-inline: max(var(--gutter), env(safe-area-inset-left, 0px)) max(var(--gutter), env(safe-area-inset-right, 0px));
+}
+
+.topbar__name {
+    margin-right: auto;
+    color: var(--tinta);
+    font-weight: var(--fw-bold);
+    letter-spacing: var(--tracking-titulo-3);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.topbar__nav {
+    display: flex;
+    gap: var(--space-6);
+}
+
+.topbar__link {
+    position: relative;
+    color: var(--grafito);
+    font-size: 15px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.topbar__link:hover,
+.topbar__link[aria-current] {
+    color: var(--tinta);
+}
+
+/* La sección actual se marca con un píxel cobalto bajo el enlace. */
+.topbar__link[aria-current]::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -8px;
+    width: 6px;
+    height: 6px;
+    translate: -50% 0;
+    background: var(--cobalto);
+}
+
+.topbar__tools {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.topbar__toggle {
+    display: inline-grid;
+    place-items: center;
+    min-width: 36px;
+    height: 36px;
+    padding: 0 var(--space-2);
+    background: transparent;
+    border: 1px solid var(--trazo);
+    border-radius: var(--radius-sm);
+    color: var(--tinta);
+    font: var(--fw-semibold) 13px/1 var(--font-sans);
+    cursor: pointer;
+}
+
+.topbar__toggle:hover {
+    border-color: var(--grafito);
+}
+
+.topbar__toggle svg {
+    width: 16px;
+    height: 16px;
+}
+
+@media (max-width: 760px) {
+    .topbar__nav {
+        display: none;
+    }
+}

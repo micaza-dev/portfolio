@@ -3,11 +3,6 @@ import { ui } from './ui'
 
 export type Lang = 'en' | 'es'
 
-// Cada idioma se nombra en su propio idioma, como es habitual en selectores.
-export const LANGUAGES: Record<Lang, string> = {
-    en: 'English',
-    es: 'Español',
-}
 
 // Texto de contenido en todos los idiomas soportados.
 export type Localized = Record<Lang, string>
